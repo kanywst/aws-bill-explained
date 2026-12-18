@@ -431,18 +431,20 @@
   },
   {
     "slug": "devops-agent",
-    "name": "AWS DevOps Agent",
+    "name": "AWS Ops Agent (formerly AWS DevOps Agent)",
     "category": "management",
     "meters": ["time"],
-    "oneLiner": "Per second of agent working time on investigations, evaluations and on-demand SRE tasks.",
-    "trap": "Idle and waiting time is free, but tools the agent calls, like Logs Insights queries and trace retrievals, bill through their own services. Paid Support plans earn monthly credits; release management is free in preview.",
+    "oneLiner": "Per second of agent working time on investigations, evaluations, on-demand SRE tasks and code reviews.",
+    "trap": "Idle time is free, but tools the agent calls, like Logs Insights queries, bill through their own services. Code reviews (code change risk analysis) are free only until February 2, 2027.",
     "billOn": ["USE1-investigation", "USE1-evaluation", "USE1-on-demand"],
     "confidence": "high",
     "sources": [
-      "https://aws.amazon.com/devops-agent/pricing/",
-      "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/DevOpsAgent/current/us-east-1/index.json"
+      "https://aws.amazon.com/ops-agent/pricing/",
+      "https://aws.amazon.com/ops-agent/faqs/",
+      "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/DevOpsAgent/current/us-east-1/index.json",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
     ],
-    "checked": "2026-11-25"
+    "checked": "2026-12-19"
   },
   {
     "slug": "devops-guru",
