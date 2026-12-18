@@ -600,11 +600,8 @@
     "trap": "Proton meters nothing; the CloudFormation stacks its templates deployed meter everything. With support ended, the console and Proton resources are gone, while the infrastructure it deployed keeps running and billing.",
     "billOn": [],
     "confidence": "high",
-    "sources": [
-      "https://aws.amazon.com/proton/pricing/",
-      "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html"
-    ],
-    "checked": "2026-11-25"
+    "sources": ["https://aws.amazon.com/proton/pricing/", "https://aws.amazon.com/proton/"],
+    "checked": "2026-12-19"
   },
   {
     "slug": "repost-private",
