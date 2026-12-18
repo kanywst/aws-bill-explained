@@ -165,10 +165,10 @@
     "confidence": "medium",
     "sources": [
       "https://aws.amazon.com/end-user-messaging/pricing/",
-      "https://docs.aws.amazon.com/end-user-messaging/latest/userguide/nx-sms-scale-spending.html",
+      "https://docs.aws.amazon.com/end-user-messaging/latest/userguide/sms-scale-spending.html",
       "https://docs.aws.amazon.com/sms-voice/latest/userguide/sms-billing.html"
     ],
-    "checked": "2026-11-25"
+    "checked": "2026-12-19"
   },
   {
     "slug": "eventbridge",
